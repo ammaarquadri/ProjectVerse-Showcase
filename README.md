@@ -9,8 +9,12 @@
 *Where developers connect, ideas take shape, and projects find their audience.*
 
 [![Live Website](https://img.shields.io/badge/LIVE_WEBSITE-Explore_ProjectVerse-7C3AED?style=for-the-badge&logo=cloudflare&logoColor=white)](https://projectverse-1xb.pages.dev/)
+[![Wake Backend](https://img.shields.io/badge/WAKE_BACKEND-Start_Server-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://projectverse-api-kdb1.onrender.com/api/health)
 [![Source Code](https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ammaarquadri/ProjectVerse)
 [![Presentation](https://img.shields.io/badge/PRESENTATION-PowerPoint-CA5010?style=for-the-badge&logo=googleslides&logoColor=white)](Documentation/ProjectVerse_Project_Presentation.pdf)
+
+> [!NOTE]
+> ProjectVerse uses Render's free-tier hosting. If the website does not load project data immediately, click **WAKE BACKEND** above to activate the server. Allow approximately 30–60 seconds for the cold start, then refresh the website.
 
 ![Status](https://img.shields.io/badge/STATUS-LIVE-22C55E?style=flat-square)
 ![Architecture](https://img.shields.io/badge/ARCHITECTURE-PERN-8B5CF6?style=flat-square)
